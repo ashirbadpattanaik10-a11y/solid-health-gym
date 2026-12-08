@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d14">
+
+  <meta name="description" content="Meet Jay Prakash Jena and Gangadhar Nayak, the trainers at Solid Health Gym, Bhubaneswar.">
+
+  <title>Our Trainers | Solid Health Gym</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    /* TRAINERS PAGE ONLY */
+
+    .trainers-page .page-hero-image {
+      background: #111923;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trainers-page .page-hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .trainers-page .trainer-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 50px;
+    }
+
+    .trainers-page .trainer-card {
+      background: #172331;
+      padding: 14px;
+      overflow: hidden;
+    }
+
+    .trainers-page .trainer-photo {
+      width: 100%;
+      height: 570px;
+      background: #0b1018;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .trainers-page .trainer-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .trainers-page .trainer-card:hover .trainer-photo img {
+      transform: scale(1.015);
+    }
+
+    .trainers-page .trainer-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 7px 10px;
+      gap: 12px;
+    }
+
+    .trainers-page .trainer-meta small {
+      color: #00b4ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .trainers-page .trainer-meta h3 {
+      color: #f5f5f5;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: clamp(25px, 3vw, 35px);
+      font-weight: 700;
+      margin: 7px 0 0;
+    }
+
+    .trainers-page .trainer-meta > span {
+      color: #ffd700;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 25px;
+    }
+
+    .trainers-page .trainer-description {
+      color: #a7b2bf;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 0 7px 12px;
+    }
+
+    .trainers-page .trainer-note {
+      color: #a7b2bf;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-top: 22px;
+    }
+
+    .trainers-page .staff-contact {
+      margin-top: 55px;
+      padding: 30px;
+      background: #131d29;
+      border-left: 3px solid #ffd700;
+    }
+
+    .trainers-page .staff-contact h3 {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 29px;
+      margin-bottom: 10px;
+    }
+
+    .trainers-page .staff-contact p {
+      color: #a7b2bf;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .trainers-page .staff-contact a {
+      color: #ffd700;
+      font-weight: 700;
+    }
+
+    @media (max-width: 760px) {
+      .trainers-page .trainer-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .trainers-page .trainer-photo {
+        height: 540px;
+      }
+
+      .trainers-page .trainer-meta h3 {
+        font-size: 29px;
+      }
+
+      .trainers-page .staff-contact {
+        padding: 23px;
+      }
+
+      .trainers-page .page-hero-image {
+        height: 360px;
+        width: min(100%, 310px);
+        margin: auto;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .trainers-page .trainer-photo {
+        height: 460px;
+      }
+    }
+  </style>
+</head>
+
+<body class="trainers-page">
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<!-- NAVIGATION -->
+<header class="site-header">
+  <div class="header-inner">
+
+    <a class="brand" href="index.html" aria-label="Solid Health Gym home">
+      <span class="brand-logo">
+        <img src="assets/logo.png" alt="Solid Health Gym logo">
+      </span>
+
+      <span class="brand-text">
+        <strong>SOLID HEALTH</strong>
+        <small>GYM · BHUBANESWAR</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="site-nav">
+
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="trainers.html" aria-current="page">Trainers</a>
+      <a href="membership.html">Membership</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a class="header-call" href="tel:+916370787817">
+      Call reception <span>↗</span>
+    </a>
+
+  </div>
+</header>
+
+
+<main id="main-content">
+
+  <!-- HERO -->
+  <section class="page-hero section-shell">
+
+    <div>
+      <p class="eyebrow">
+        <span class="eyebrow-mark"></span>
+        THE PEOPLE WHO GUIDE YOU
+      </p>
+
+      <h1>
+        GOOD TRAINING.<br>
+        <span>HELPFUL PEOPLE.</span>
+      </h1>
+
+      <p class="page-lead">
+        Meet the people who help you make the most of every gym session.
+      </p>
+    </div>
+
+    <div class="page-hero-image portrait-hero">
+      <img src="assets/trainer-1.png"
+        alt="Jay Prakash Jena, gym trainer at Solid Health Gym">
+    </div>
+
+  </section>
+
+
+  <!-- TRAINING TEAM -->
+  <section class="section section-shell trainers-content">
+
+    <div class="section-index">
+      01 / THE TRAINING TEAM
+    </div>
+
+    <div class="split-heading">
+
+      <h2>
+        Ask questions.<br>
+        <span>Learn as you go.</span>
+      </h2>
+
+      <div class="section-copy">
+        <p>
+          Our trainers are present on the gym floor to provide general
+          guidance with exercises, equipment and correct form.
+        </p>
+
+        <p>
+          This guidance is available as part of your regular gym
+          experience at no additional charge.
+        </p>
+      </div>
+
+    </div>
+
+
+    <!-- TRAINER CARDS -->
+    <div class="trainer-grid">
+
+      <!-- JAY PRAKASH JENA -->
+      <article class="trainer-card">
+
+        <div class="trainer-photo">
+          <img
+            src="assets/trainer-1.png"
+            alt="Jay Prakash Jena wearing the Solid Health Gym uniform"
+            loading="eager">
+        </div>
+
+        <div class="trainer-meta">
+
+          <div>
+            <small>GYM TRAINER</small>
+            <h3>Jay Prakash Jena</h3>
+          </div>
+
+          <span>01</span>
+
+        </div>
+
+        <p class="trainer-description">
+          Available to help members with general training guidance,
+          exercise technique and equipment use.
+        </p>
+
+      </article>
+
+
+      <!-- GANGADHAR NAYAK -->
+      <article class="trainer-card">
+
+        <div class="trainer-photo">
+          <img
+            src="assets/trainer-2.png"
+            alt="Gangadhar Nayak wearing the Solid Health Gym uniform"
+            loading="lazy">
+        </div>
+
+        <div class="trainer-meta">
+
+          <div>
+            <small>GYM TRAINER</small>
+            <h3>Gangadhar Nayak</h3>
+          </div>
+
+          <span>02</span>
+
+        </div>
+
+        <p class="trainer-description">
+          Available to assist members with general exercise support,
+          equipment and form.
+        </p>
+
+      </article>
+
+    </div>
+
+
+    <p class="trainer-note">
+      Our team is here to help members feel comfortable and confident
+      while using the gym.
+    </p>
+
+
+    <!-- RECEPTION -->
+    <div class="staff-contact">
+
+      <h3>Need assistance?</h3>
+
+      <p>
+        For membership enquiries, timings and general information,
+        contact our receptionist,
+        <strong>Bijay Kumar Behera</strong>.
+      </p>
+
+      <p>
+        <a href="tel:+916370787817">Call reception · 63707 87817 ↗</a>
+      </p>
+
+    </div>
+
+  </section>
+
+
+  
+  <section class="section section-shell guidance-callout">
+
+    <div>
+      <span class="callout-icon">✳</span>
+
+      <h2>
+        Guidance is part<br>
+        of the <span>membership.</span>
+      </h2>
+    </div>
+
+    <p>
+      Our trainers can help with general exercise guidance,
+      equipment use and form at no extra charge.
+      For membership questions, contact reception.
+    </p>
+
+    <a class="btn btn-yellow" href="tel:+916370787817">
+      Call reception <span>↗</span>
+    </a>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="footer-main section-shell">
+
+    <div class="footer-brand-block">
+
+      <a class="footer-wordmark" href="index.html">
+        SOLID <span>HEALTH GYM</span>
+      </a>
+
+      <p>
+        Your neighbourhood fitness space in New Forest Park,
+        Bhubaneswar.
+      </p>
+
+    </div>
+
+
+    <div class="footer-links">
+
+      <small>EXPLORE</small>
+
+      <a href="about.html">About</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="trainers.html">Trainers</a>
+      <a href="membership.html">Membership</a>
+      <a href="gallery.html">Gallery</a>
+
+    </div>
+
+
+    <div class="footer-links">
+
+      <small>GET IN TOUCH</small>
+
+      <a href="tel:+916370787817">63707 87817</a>
+      <a href="tel:+917978454995">79784 54995</a>
+
+      <a href="https://www.instagram.com/solidhealthg/"
+        target="_blank"
+        rel="noopener noreferrer">
+        Instagram ↗
+      </a>
+
+      <a href="contact.html">Location &amp; timings</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom section-shell">
+
+    <span>
+      © <span data-year></span> Solid Health Gym
+    </span>
+
+    <a href="#main-content">BACK TO TOP ↑</a>
+
+    <span>NEW FOREST PARK · BHUBANESWAR</span>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
